@@ -18,7 +18,7 @@ find.addEventListener('click',function(e){
 });
 
 async function getCity(){
-    let info = await fetch(`http://api.weatherapi.com/v1/forecast.json?key=f89d95d7c5624ce4a73153133251909&q=${typeSearsh.value}&days=3`);
+    let info = await fetch(`https://api.weatherapi.com/v1/forecast.json?key=f89d95d7c5624ce4a73153133251909&q=${typeSearsh.value}&days=3`);
     let city = await info.json();
     table.innerHTML=`<thead>
                     <tr>
@@ -72,7 +72,7 @@ async function getCity(){
 }
 
 async function displayCity(){
-    let info = await fetch(`http://api.weatherapi.com/v1/forecast.json?key=f89d95d7c5624ce4a73153133251909&q=cairo&days=3`);
+    let info = await fetch(`https://api.weatherapi.com/v1/forecast.json?key=f89d95d7c5624ce4a73153133251909&q=cairo&days=3`);
     let city = await info.json();
     table.innerHTML=`<thead>
                     <tr>
