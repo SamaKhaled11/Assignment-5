@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Weather</title>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container my-4">
+            <div class="logo w-20 m-3">
+               <a href="" class="row text-decoration-none w-100 justify-content-end">
+                    <div class="logoImg col-6">
+                        <img src="imgs/logo@2x.png" alt="">
+                    </div>
+                    <div class="title col-6">
+                        <h1>Weather</h1>
+                        <p>tagline goes here</p>
+                    </div>
+               </a> 
+            </div>
+            <div class="list">
+                <a herf="" class=" text-decoration-none">Home</a>
+                <a herf="" class=" text-decoration-none">News</a>
+                <a herf="" class=" text-decoration-none">Live cameras</a>
+                <a herf="" class=" text-decoration-none">Photos</a>
+                <a herf="" class=" text-decoration-none">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <div class="container-70 pt-5">         
+            <div class="searchBar w-100 position-relative mb-5">
+                <input id="typeSearsh" oninput="getCity()" class="w-100 typeI" type="search" placeholder="Find your location...">
+                <input id="find" class="position-absolute buttonT" type="button" value="Find">
+            </div>
+            <table id="table" class="w-100 displayTable">
+            </table>
+        </div>
+    </main>
+    <footer class="mt-5">
+        <div class="container pt-5">
+            <div class="row subscribe">
+                <div class="searchBar position-relative mb-5 col-8">
+                    <input class="w-100 typeI" type="search" placeholder="Enter your email to subscribe...">
+                    <input class="position-absolute buttonT" type="button" value="subscribe">
+                    <p class="text-light">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+                </div>
+                <div class="col-3">
+                    <div class="social text-end">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-google"></i>
+                        <i class="fa-brands fa-pinterest"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="bootstrap.bundle.js"></script>
+    <script src="jmain.js"></script>
+</body>
+</html>
